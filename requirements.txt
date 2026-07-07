@@ -1,0 +1,6 @@
+duckdb==1.5.4
+google-adk==2.3.0
+matplotlib==3.10.9
+mcp==1.28.1
+pandas==2.3.3
+python-dotenv==1.2.2
